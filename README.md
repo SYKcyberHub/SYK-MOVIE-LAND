@@ -3,6 +3,7 @@
 Android-first, mobile-responsive movie discovery PWA.
 
 ## Included in this release
+- External CSS and JavaScript with a restrictive Content Security Policy (CSP) to reduce inline-script injection risk.
 - Responsive catalogue cards, search and genre/type filters.
 - Movie detail sheets and local star ratings/reviews.
 - Watchlist, recently viewed history and light/dark theme.
