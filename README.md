@@ -1,21 +1,23 @@
 # SYK Movie Land
 
-A mobile-first cinematic movie discovery web app.
+Android-first, mobile-responsive movie discovery PWA.
 
-## Included in this starter
-- Responsive dark cinematic interface
-- Search and genre/type filters
-- Title details and locally saved watchlist
-- Web app manifest for installability metadata
-- GitHub Pages-compatible static hosting
+## Included in this release
+- Responsive catalogue cards, search and genre/type filters.
+- Movie detail sheets and local star ratings/reviews.
+- Watchlist, recently viewed history and light/dark theme.
+- Feedback form and privacy notice.
+- Installable PWA manifest, app icon and offline shell caching.
 
-## Publish with GitHub Pages
-In the repository, open **Settings → Pages**. Choose **Deploy from a branch**, select **main** and **/(root)**, then Save. GitHub Pages must be enabled by the repository owner.
+## Production boundary
+This release is a **front-end prototype** with sample catalogue entries. It does not include a movie streaming backend, licensed movie files, live TV feeds, payment processing, ad network, account system, or a connected feedback service. Watchlist/reviews/feedback are stored only in the visitor's browser and are not synchronized.
 
-## Security and production status
-This repository currently contains a static front-end preview. It does **not** yet include secure user accounts, cloud-synced watchlists, a protected admin dashboard, payment processing, or ad monetization. Do not enter passwords, payment details, or secret API keys into this preview.
+Before public production:
+1. Replace demo entries with metadata and artwork you are authorized to use.
+2. Connect only licensed, public-domain, or otherwise rights-cleared playback/trailer providers.
+3. Add a secure backend and database with row-level access policies; never expose service-role secrets in browser code.
+4. Add owner/admin authentication, moderation, content takedown, privacy policy and terms.
+5. Test playback, subtitles, accessibility, performance, security headers and offline behavior on Android.
 
-For a production release, configure a separate Supabase project owned for this app, enable email authentication, enforce Row Level Security on every user/admin table, and keep privileged keys only in server-side functions. Do not reuse credentials or databases from other SYK projects.
-
-## Content and costs
-Only stream content you own, have licensed, or are authorized to distribute. External video hosting and high-traffic delivery are not guaranteed to be free. Ads and premium subscriptions require approved provider accounts, compliant policies, and verified payment handling. Never label a title premium-paid until server-side payment verification is implemented.
+## Deployment
+Enable GitHub Pages for the repository's `main` branch (root). PWA service workers require HTTPS, which GitHub Pages provides.
