@@ -21,3 +21,6 @@ Before public production:
 
 ## Deployment
 Enable GitHub Pages for the repository's `main` branch (root). PWA service workers require HTTPS, which GitHub Pages provides.
+
+
+GitHub Pages deployment is configured to enable Pages on first deployment.
