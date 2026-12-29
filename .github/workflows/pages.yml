@@ -1,4 +1,4 @@
-name: Deploy SYK Movie Land to GitHub Pages
+name: Deploy SYK Movie Land to GitHub Pages (auto-enable)
 on:
   push:
     branches: [main]
