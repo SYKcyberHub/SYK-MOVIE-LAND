@@ -1,1 +1,15 @@
-{"name":"SYK Movie Land","short_name":"SYK Movies","start_url":"./","display":"standalone","background_color":"#09090d","theme_color":"#09090d","description":"Discover movies and series on SYK Movie Land","icons":[]}
+{
+  "name": "SYK Movie Land",
+  "short_name": "SYK Movies",
+  "description": "Discover films, series, trailers and cinema stories.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080a10",
+  "theme_color": "#090d16",
+  "categories": ["entertainment", "video"],
+  "icons": [
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
